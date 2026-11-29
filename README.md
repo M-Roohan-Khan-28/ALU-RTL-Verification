@@ -1,5 +1,14 @@
 # 8-Bit ALU RTL and Verification
 
+## Separate deterministic UVM/SVA adapter
+
+The [ALU UVM/SVA adapter guide](docs/DETERMINISTIC_ALU_UVM.md) describes the
+separate AMBA environment against the unchanged full-SHA ALU source lock.
+This documentation does not replace the portable results below or execute
+the original randomized bench. [New raw evidence](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/89c8fc3ccfd788e10c97acc1ea85727ee426c5ed/reports/alu-uvm-2026-11-29/SUMMARY.md)
+records 26/26 required PASS from the pinned clean source. Coverage and
+randomization remain NOT RUN.
+
 **SystemVerilog · Eight operations · Directed simulation**
 
 An 8-bit combinational arithmetic and logic unit with eight opcodes, result, carry, and zero outputs. The standalone project includes a deterministic self-checking testbench, an independent expected-result model, and reproducible ModelSim scripts.
@@ -61,8 +70,9 @@ It is a short directed capture, not a trace of all exhaustive tuples. The
 give opcode and test details.
 
 The original constrained-random suite remains licence-blocked and NOT RUN.
-Starter did not execute the probed randomization, covergroups, SVA, or UVM
-flows. Passing tuples are not code/functional coverage closure, and other
+Those historical Starter probes did not execute randomization, covergroups,
+SVA, or UVM. The separate adapter guide above records the newer qualified
+deterministic UVM/SVA configuration; it does not rerun the original bench. Passing tuples are not code/functional coverage closure, and other
 parameter widths, X/Z behavior, synthesis, timing, FPGA and hardware are not
 established.
 
