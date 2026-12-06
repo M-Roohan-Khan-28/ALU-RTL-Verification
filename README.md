@@ -2,12 +2,41 @@
 
 ## Separate deterministic UVM/SVA adapter
 
+## Accepted merged-source closeout - 6 December 2026
+
+The [new accepted report](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/e10def0f50639aca1534bd2f7220fd58ac73ba13/reports/alu-owned-merged-2026-12-06/SUMMARY.md) records fresh detached AMBA
+`ea923ec7984a1bcf3936c2317245de5191f4392e`, merged through [AMBA PR #24](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/pull/24).
+Separate executor **32/32** and ALU integration **21/21** controls passed,
+then the complete preserved **26/26** semantic inventory passed with actual
+aggregate, worker, controller and outer exits **0**. All 28 environment and
+four DUT input hashes matched, and retained-process completion was confirmed.
+The DUT stays locked to `d87cb160e86f50f74b2836d247d3384e0c03fdba`.
+
+Actual results: **79/79** predicate fixtures; five negative/five legal SVA
+controls; UVM **18 / 482 / 524,288** vectors and **54 / 1,446 / 1,572,864**
+comparisons; **11/11** exact expected-fault detections with child-wrapper exit
+1 and passing parent controls. Portable: **1,380 checks**; separate exhaustive
+**524,288 tuples, 254 directed vectors, 1,792 identities, 1,579,002 comparisons**.
+These are distinct counts, not functional coverage. [Tested serial reproduction](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/e10def0f50639aca1534bd2f7220fd58ac73ba13/reports/alu-owned-merged-2026-12-06/REPRODUCE.md)
+and [actual VCD-derived figures](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/e10def0f50639aca1534bd2f7220fd58ac73ba13/reports/alu-owned-merged-2026-12-06/raw/figures/MANIFEST.json)
+include exact commands, seed `0x28A6BEEF`, tools, raw logs and byte provenance.
+
+This qualified ALU-specific execution arrangement supersedes the old recovery
+approach while preserving its failed reports and native/optimizer evidence.
+It does not establish historical USB/native failure causes or general lifecycle
+repeatability. Functional coverage, constrained randomization and the original
+advanced ALU/APB environments remain **NOT RUN**. WIDTH=8 known-input scope;
+other widths, X/Z behavior, coverage closure, synthesis, timing, FPGA and hardware
+remain unverified. No RTL, source provenance, licences or attribution changed.
+
+### Historical November closeout (preserved failure)
+
 The [ALU UVM/SVA adapter guide](docs/DETERMINISTIC_ALU_UVM.md) describes the
 separate AMBA environment against the unchanged executable DUT lock.
 [AMBA implementation PR #20](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/pull/20) merged normally at `b91fbc60d3a37d89a071aa0fe9d0199f1a08a51c`;
 [ALU adapter documentation PR #4](https://github.com/M-Roohan-Khan-28/ALU-RTL-Verification/pull/4) merged at `20b9734b6e04c3cd979609426cd65358eb3f2c3e`.
 
-**The new merged-source closeout is BLOCKED, not a 26/26 PASS.**
+**The 29 November merged-source attempt remains historically BLOCKED.**
 The [separate attempted-run report](https://github.com/M-Roohan-Khan-28/AMBA-Protocol-Verification/blob/6b79f04da54daa9d7c7c14bbda4da33d8030312d/reports/alu-uvm-merged-2026-11-29/SUMMARY.md) classifies the 26 required
 substeps as **11 PASS, 4 FAIL, 1 ABORTED / NOT COMPLETED, and 10 NOT RUN**.
 The preserved partial JSON has `aggregate_exit_code=1`, `milestone_pass=false`
