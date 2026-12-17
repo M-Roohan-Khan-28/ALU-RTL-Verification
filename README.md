@@ -1,5 +1,7 @@
 # 8-Bit ALU RTL and Verification
 
+[ALU implementation study](study/README.md) compares SKY130 signal routing and timing with a separate Cyclone IV E virtual-pin fit.
+
 ## Separate deterministic UVM/SVA adapter
 
 ## Accepted merged-source closeout - 6 December 2026

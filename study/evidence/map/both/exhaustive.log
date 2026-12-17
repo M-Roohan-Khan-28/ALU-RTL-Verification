@@ -1,0 +1,2 @@
+ALU_EXHAUSTIVE_PASS 524288
+check.sv:32: $finish called at 524288 (1s)

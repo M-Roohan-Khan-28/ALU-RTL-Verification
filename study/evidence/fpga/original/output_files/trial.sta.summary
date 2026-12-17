@@ -1,0 +1,29 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'external'
+Slack : 0.620
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'external'
+Slack : 1.925
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'external'
+Slack : 0.953
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'external'
+Slack : 1.717
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'external'
+Slack : 4.653
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'external'
+Slack : 0.793
+TNS   : 0.000
+
+------------------------------------------------------------

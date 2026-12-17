@@ -1,0 +1,52 @@
+{
+  "original": {
+    "command": [
+      "openroad",
+      "-no_init",
+      "-no_splash",
+      "-threads",
+      "2",
+      "-exit",
+      "route.tcl"
+    ],
+    "exit": 0,
+    "accepted": true,
+    "hashes": {
+      "mapped.v": "bb29eb2273e0e38782e4e1f71f72d3178ee5abaddcfbc0fbba13ec97ba2a4e92",
+      "placed.def": "c4af7e2e4d5bf4f1043e32f6baa217e4edb9b8472b03a10e62a18a12aea3d815",
+      "route.log": "f10a5955dc4e44916b3c0005bf34835d8dd888715230b0e05aa69cb622e706d3",
+      "route.tcl": "b48b99f3f68e83d2e666061e49eb999176468328882b3cbd05dfd3afb617fa05",
+      "routed.def": "0d3992fd326ddaa049c4bd5f36e16efd34a359d4d5615e1ceca608ca154a6db8",
+      "routed.odb": "b3700583d63d942fc10cfb759c4e81cb6b6035ca94cfd7951d828e381bc14f54",
+      "signals.guide": "45304fc7b3f152a868cb13326f6aad57352d05311c5f1144f2a777f0e073ba4c",
+      "violations.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "both": {
+    "command": [
+      "openroad",
+      "-no_init",
+      "-no_splash",
+      "-threads",
+      "2",
+      "-exit",
+      "route.tcl"
+    ],
+    "exit": 0,
+    "accepted": true,
+    "hashes": {
+      "design.sv": "326336abda3260fbe79991f3e851ef2eb492f0d449704906b3fba56496c49c4f",
+      "mapped.v": "94a49a8eeb3be74922954b14ce0c0b77bd95700481adfd0977ad5c83cca90c61",
+      "placed.def": "425457699814b4ed155b6d5cf006163900eae205ea3c3017c94614ac00e4b0d9",
+      "proof.log": "149c88c24d46f1a2d26fafa15b609086fd4884237379f47f28d9f3a0a16d3b31",
+      "proof.ys": "bee35fc161940b8bcc1f73fa1b0a000d18449e5b5d6ee3369eab299ab1e6e9e7",
+      "route.log": "d1e1b268a046c6866f77ac4af840e911379ca9e2080e555ba8e1289c99325b40",
+      "route.tcl": "b48b99f3f68e83d2e666061e49eb999176468328882b3cbd05dfd3afb617fa05",
+      "routed.def": "499143bfc17806797cb2d95bd75611f5512f7e9ce6085fba379c15efead4cc40",
+      "routed.odb": "752f82c5d9be26823b621927ae797825fe08a2926dffd4e77c75fe75819669a9",
+      "signals.guide": "70619d916e744472e69f0fc3d21c9f88e7282323c582f2a045339d17de8cca2a",
+      "unused.txt": "ddd726cda35e94e859050d2cbbca9e0a9b1fa3bf728649012059bb4e1dcb5350",
+      "violations.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

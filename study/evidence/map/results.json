@@ -1,0 +1,38 @@
+{
+  "original": {
+    "area_um2": 1163.616,
+    "cells": 197,
+    "exhaustive": 524288,
+    "formal": "PASS",
+    "netlist_sha256": "bb29eb2273e0e38782e4e1f71f72d3178ee5abaddcfbc0fbba13ec97ba2a4e92",
+    "slack_ns": {
+      "tt_025C_1v80": 5.4975,
+      "ss_100C_1v60": 3.2481,
+      "ff_n40C_1v95": 6.4228
+    }
+  },
+  "barrel": {
+    "area_um2": 1163.616,
+    "cells": 176,
+    "exhaustive": 524288,
+    "formal": "PASS",
+    "netlist_sha256": "81de007404ccc8d7ba54a79a9cc86c1e245d34ba5083e1cf323393527adaebf6",
+    "slack_ns": {
+      "tt_025C_1v80": 5.0121,
+      "ss_100C_1v60": 1.9801,
+      "ff_n40C_1v95": 6.1163
+    }
+  },
+  "both": {
+    "area_um2": 1096.0512,
+    "cells": 162,
+    "exhaustive": 524288,
+    "formal": "PASS",
+    "netlist_sha256": "ca8512e15221daf6210585dedd456cd09c5e1cc5bb307ec5e25c5df82051d549",
+    "slack_ns": {
+      "tt_025C_1v80": 4.7556,
+      "ss_100C_1v60": 1.4399,
+      "ff_n40C_1v95": 6.0768
+    }
+  }
+}

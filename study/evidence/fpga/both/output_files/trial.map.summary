@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri Dec 18 04:35:13 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : trial
+Top-level Entity Name : candidate
+Family : Cyclone IV E
+Total logic elements : 105
+    Total combinational functions : 105
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 0
+Total virtual pins : 29
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

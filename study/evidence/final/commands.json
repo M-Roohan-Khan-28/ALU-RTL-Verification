@@ -1,0 +1,49 @@
+[
+  {
+    "case": "tuned",
+    "step": "extract",
+    "command": [
+      "openroad",
+      "-no_init",
+      "-no_splash",
+      "-threads",
+      "2",
+      "-exit",
+      "rc.tcl"
+    ],
+    "exit": 0
+  },
+  {
+    "case": "tuned",
+    "step": "tt_025C_1v80",
+    "command": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "post.tcl"
+    ],
+    "exit": 0
+  },
+  {
+    "case": "tuned",
+    "step": "ss_100C_1v60",
+    "command": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "post.tcl"
+    ],
+    "exit": 0
+  },
+  {
+    "case": "tuned",
+    "step": "ff_n40C_1v95",
+    "command": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "post.tcl"
+    ],
+    "exit": 0
+  }
+]
