@@ -1,0 +1,56 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\alu": {
+         "num_wires":         102,
+         "num_wire_bits":     274,
+         "num_pub_wires":     6,
+         "num_pub_wire_bits": 29,
+         "num_ports":         6,
+         "num_port_bits":     29,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         139,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "CARRY4": 5,
+            "INV": 8,
+            "LUT1": 4,
+            "LUT2": 12,
+            "LUT3": 11,
+            "LUT4": 21,
+            "LUT5": 9,
+            "LUT6": 26,
+            "MUXF7": 34,
+            "MUXF8": 9
+         }
+      }
+   },
+      "design": {
+         "num_wires":         102,
+         "num_wire_bits":     274,
+         "num_pub_wires":     6,
+         "num_pub_wire_bits": 29,
+         "num_ports":         6,
+         "num_port_bits":     29,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         139,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "CARRY4": 5,
+            "INV": 8,
+            "LUT1": 4,
+            "LUT2": 12,
+            "LUT3": 11,
+            "LUT4": 21,
+            "LUT5": 9,
+            "LUT6": 26,
+            "MUXF7": 34,
+            "MUXF8": 9
+         }
+      }
+}

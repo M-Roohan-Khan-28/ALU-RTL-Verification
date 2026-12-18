@@ -1,5 +1,7 @@
 # 8-Bit ALU RTL and Verification
 
+[Xilinx 7-series mapping and powered SKY130 block](study/power/README.md) adds post-synthesis checks, power-grid connectivity, extracted timing and a local layout comparison with a deliberate mismatch control.
+
 [ALU implementation study](study/README.md) compares SKY130 signal routing and timing with a separate Cyclone IV E virtual-pin fit.
 
 ## Separate deterministic UVM/SVA adapter

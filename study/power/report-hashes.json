@@ -1,0 +1,90 @@
+{
+  "study/xc7/evidence/original-test.log": {
+    "original": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b",
+    "published": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b"
+  },
+  "study/xc7/evidence/compact-test.log": {
+    "original": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b",
+    "published": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b"
+  },
+  "study/xc7/evidence/results.json": {
+    "original": "261ef482765ac37d5fa706fe1f4e88cbb6ec7872392b2cf915822cf189dd60c5",
+    "published": "261ef482765ac37d5fa706fe1f4e88cbb6ec7872392b2cf915822cf189dd60c5"
+  },
+  "study/xc7/evidence/original-stats.json": {
+    "original": "6db87dbba57b81b6ed3712001c2b31cb05718198f449a10f5787dee900ce8338",
+    "published": "06bae55436a9a8f7b1fa5fbc00a0a3ed7b0541a9c15665726b7088d64d7d1355"
+  },
+  "study/xc7/evidence/compact-stats.json": {
+    "original": "97128ffff6d2166a003b24bde91bea64598cac0dff68d3061c398eec4c197827",
+    "published": "2eb16424e0ee0037fe5a76f6977b19bcd1e2866f6cdc60da4ae75b18011ee985"
+  },
+  "study/power/evidence/initial/results.json": {
+    "original": "9bf714f837503e5822f7565a4f3403315c4f2dc4768047873c75bbbc0aaf1021",
+    "published": "9bf714f837503e5822f7565a4f3403315c4f2dc4768047873c75bbbc0aaf1021"
+  },
+  "study/power/evidence/initial/ss_100C_1v60.log": {
+    "original": "3b2498c0e1a549073eb7f54433006a92cc6b7005ea24a89e1ecca5f123b4a5ca",
+    "published": "77852eb8caab2eb3d70474df6c3f5a9819b8b93621e7fd3cb3d73d77789c5ad5"
+  },
+  "study/power/evidence/initial/elec.log": {
+    "original": "799f503a53725a12bbe4e2cf26bdbf2915ef14b86397c86e78086aba8f858e1f",
+    "published": "6fcc9491d5dd0266313b63d6abe3dd81e1f2558b23a57e0a9cfb72929522f13d"
+  },
+  "study/power/evidence/three/results.json": {
+    "original": "25f7fbe498afbf171516565d5ca4c586084917d95d2dc9aa623521dc7291e6e4",
+    "published": "25f7fbe498afbf171516565d5ca4c586084917d95d2dc9aa623521dc7291e6e4"
+  },
+  "study/power/evidence/three/ss_100C_1v60.log": {
+    "original": "233ba85d81f2806120d4f39191e0168de02262360b69da98265bfb00873cbabf",
+    "published": "da5b1dad24479c5ba2fda33d08eb485053022874809a136893ed94f7bc2b0607"
+  },
+  "study/power/evidence/balanced/results.json": {
+    "original": "973dfc602bf5dd267ac24a2fc534f505f2ba0a581ac029f5c9d3ea9203f55b9a",
+    "published": "973dfc602bf5dd267ac24a2fc534f505f2ba0a581ac029f5c9d3ea9203f55b9a"
+  },
+  "study/power/evidence/balanced/ss_100C_1v60.log": {
+    "original": "c616b1c293899c2f86cb63ab9bd94b44522eb488f45b04baa5f0ceff156d05ca",
+    "published": "7ccca933401a8b99c0021e6401928f2b3f524f674cf19e547d520180f2df0f1d"
+  },
+  "study/power/evidence/balanced/route.log": {
+    "original": "93e5fae85a3b9b038c0a8bb930481beca5769055d2c6b26245a60fa413ecdf26",
+    "published": "6431298fc2f3a04bc9f042c034620af1ca7c384bf63256be0c9403d5448acf50"
+  },
+  "study/power/evidence/balanced/stream.log": {
+    "original": "63e5695e348311a8eb7efca0265b433489363f2c421a4cdbebd4b1ea4bcb1865",
+    "published": "63e5695e348311a8eb7efca0265b433489363f2c421a4cdbebd4b1ea4bcb1865"
+  },
+  "study/power/evidence/balanced/extract.log": {
+    "original": "96df8fbfd142fef20c3af4d9a65419ff2e9ea9aa2eb8c686b62ad4af1176d732",
+    "published": "203c7e2eb40ee34a8e05cb13c176b186a83a1390ca431567d4edf21dfccc4709"
+  },
+  "study/power/evidence/balanced/reference.log": {
+    "original": "835b996b27fbcb9117ef11d626cc5f7a15da56f1505195a13566bb2cd84e6c8c",
+    "published": "835b996b27fbcb9117ef11d626cc5f7a15da56f1505195a13566bb2cd84e6c8c"
+  },
+  "study/power/evidence/balanced/wrong.log": {
+    "original": "8af99b24523786facf4f21c775f21127f31a7165f26c8453c3a956b4fedae2a2",
+    "published": "8af99b24523786facf4f21c775f21127f31a7165f26c8453c3a956b4fedae2a2"
+  },
+  "study/power/evidence/balanced/ff_n40C_1v95.log": {
+    "original": "dad9a33d0acf1c4c4771831d536597b7d664b8b5e6fea3468ffba03272bd1351",
+    "published": "ecc35233831daf76de363eb3357cfab92f89c48bc456b94cbc74fff9f727b19d"
+  },
+  "study/power/evidence/balanced/tt_025C_1v80.log": {
+    "original": "06f96c954798e74cd13154538e347fe2cfb4552ab6f7174cd0b8acc51545ce44",
+    "published": "20919d3ea21340738b8fd960f2a0d1ffecf02f98434b3a065c7e72ce6e19aa68"
+  },
+  "study/power/evidence/balanced/drc.log": {
+    "original": "0ea65b423cd225049c44de1354ec9fb328462e084a5f66adf8f957e2329523fb",
+    "published": "9739bc44993b4dae5cd516f7a0490d2822858cd03e819bea0a1ec3ca80ceed3a"
+  },
+  "study/power/evidence/balanced/exhaustive.log": {
+    "original": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b",
+    "published": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b"
+  },
+  "study/power/evidence/balanced/schematic.log": {
+    "original": "9a2f90f929ee21a6dadfa735f847ec2b2cbf62880ff812ec17d7e05e66ea008d",
+    "published": "9a2f90f929ee21a6dadfa735f847ec2b2cbf62880ff812ec17d7e05e66ea008d"
+  }
+}
