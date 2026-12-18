@@ -1,0 +1,341 @@
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+PORTS 19 10
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: zero (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.4335    1.4335 ^ _153_/X (sky130_fd_sc_hd__and3b_1)
+   0.3330    1.7665 v _166_/X (sky130_fd_sc_hd__mux4_2)
+   0.2245    1.9910 ^ _167_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.0996    2.0906 v _169_/Y (sky130_fd_sc_hd__a22oi_1)
+   0.1708    2.2614 ^ _178_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.1844    2.4457 v _193_/Y (sky130_fd_sc_hd__nand3_1)
+   0.3227    2.7685 v _309_/X (sky130_fd_sc_hd__or3_2)
+   0.3718    3.1402 ^ _311_/Y (sky130_fd_sc_hd__nor4_2)
+   0.0006    3.1408 ^ zero (out)
+             3.1408   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -3.1408   data arrival time
+-------------------------------------------------------------
+             5.8592   slack (MET)
+
+
+Startpoint: b[0] (input port clocked by virtual)
+Endpoint: y[7] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v b[0] (in)
+   0.2468    1.2468 v _204_/X (sky130_fd_sc_hd__mux2_1)
+   0.1891    1.4359 v _222_/X (sky130_fd_sc_hd__maj3_2)
+   0.1829    1.6188 v _238_/X (sky130_fd_sc_hd__maj3_2)
+   0.1984    1.8172 v _249_/X (sky130_fd_sc_hd__maj3_2)
+   0.3004    2.1176 ^ _281_/Y (sky130_fd_sc_hd__a221oi_1)
+   0.0944    2.2120 v _295_/Y (sky130_fd_sc_hd__o31ai_2)
+   0.1162    2.3282 v _299_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.3089    2.6371 v _308_/X (sky130_fd_sc_hd__a211o_1)
+   0.0022    2.6393 v y[7] (out)
+             2.6393   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.6393   data arrival time
+-------------------------------------------------------------
+             6.3607   slack (MET)
+
+
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: y[6] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.4335    1.4335 ^ _153_/X (sky130_fd_sc_hd__and3b_1)
+   0.3459    1.7794 v _198_/X (sky130_fd_sc_hd__mux4_2)
+   0.2316    2.0110 ^ _199_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.1502    2.1612 ^ _200_/X (sky130_fd_sc_hd__mux2_1)
+   0.0617    2.2228 v _286_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2520    2.4748 ^ _293_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1141    2.5889 v _294_/Y (sky130_fd_sc_hd__o21ai_2)
+   0.0009    2.5898 v y[6] (out)
+             2.5898   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.5898   data arrival time
+-------------------------------------------------------------
+             6.4102   slack (MET)
+
+
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: carry (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.2177    1.2177 ^ _205_/X (sky130_fd_sc_hd__xor2_1)
+   0.1532    1.3709 ^ _222_/X (sky130_fd_sc_hd__maj3_2)
+   0.1289    1.4998 ^ _238_/X (sky130_fd_sc_hd__maj3_2)
+   0.1463    1.6461 ^ _249_/X (sky130_fd_sc_hd__maj3_2)
+   0.0855    1.7316 v _281_/Y (sky130_fd_sc_hd__a221oi_1)
+   0.3059    2.0375 ^ _295_/Y (sky130_fd_sc_hd__o31ai_2)
+   0.0328    2.0703 v _312_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.3888    2.4591 ^ _313_/Y (sky130_fd_sc_hd__nor4_2)
+   0.0014    2.4605 ^ carry (out)
+             2.4605   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.4605   data arrival time
+-------------------------------------------------------------
+             6.5395   slack (MET)
+
+
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: y[1] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.4335    1.4335 ^ _153_/X (sky130_fd_sc_hd__and3b_1)
+   0.3459    1.7794 v _198_/X (sky130_fd_sc_hd__mux4_2)
+   0.2316    2.0110 ^ _199_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.1502    2.1612 ^ _200_/X (sky130_fd_sc_hd__mux2_1)
+   0.0550    2.2162 v _202_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0714    2.2876 ^ _203_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1610    2.4486 v _215_/Y (sky130_fd_sc_hd__nand3_1)
+   0.0015    2.4501 v y[1] (out)
+             2.4501   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.4501   data arrival time
+-------------------------------------------------------------
+             6.5499   slack (MET)
+
+
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: y[0] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.4335    1.4335 ^ _153_/X (sky130_fd_sc_hd__and3b_1)
+   0.3330    1.7665 v _166_/X (sky130_fd_sc_hd__mux4_2)
+   0.2245    1.9910 ^ _167_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.0996    2.0906 v _169_/Y (sky130_fd_sc_hd__a22oi_1)
+   0.1708    2.2614 ^ _178_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.1844    2.4457 v _193_/Y (sky130_fd_sc_hd__nand3_1)
+   0.0011    2.4469 v y[0] (out)
+             2.4469   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.4469   data arrival time
+-------------------------------------------------------------
+             6.5531   slack (MET)
+
+
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: y[5] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.4335    1.4335 ^ _153_/X (sky130_fd_sc_hd__and3b_1)
+   0.3459    1.7794 v _198_/X (sky130_fd_sc_hd__mux4_2)
+   0.2316    2.0110 ^ _199_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.0277    2.0387 v _269_/Y (sky130_fd_sc_hd__nor3_1)
+   0.0844    2.1231 ^ _270_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0429    2.1659 v _271_/Y (sky130_fd_sc_hd__nor2_1)
+   0.2171    2.3831 v _277_/X (sky130_fd_sc_hd__a211o_1)
+   0.0015    2.3846 v y[5] (out)
+             2.3846   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.3846   data arrival time
+-------------------------------------------------------------
+             6.6154   slack (MET)
+
+
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: y[2] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.4335    1.4335 ^ _153_/X (sky130_fd_sc_hd__and3b_1)
+   0.1937    1.6272 ^ _198_/X (sky130_fd_sc_hd__mux4_2)
+   0.0903    1.7175 v _199_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.1599    1.8774 ^ _220_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0695    1.9469 v _221_/Y (sky130_fd_sc_hd__nand2_1)
+   0.4143    2.3612 ^ _232_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.0013    2.3625 ^ y[2] (out)
+             2.3625   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.3625   data arrival time
+-------------------------------------------------------------
+             6.6375   slack (MET)
+
+
+Startpoint: op[0] (input port clocked by virtual)
+Endpoint: y[3] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v op[0] (in)
+   0.4335    1.4335 ^ _153_/X (sky130_fd_sc_hd__and3b_1)
+   0.3330    1.7665 v _166_/X (sky130_fd_sc_hd__mux4_2)
+   0.2245    1.9910 ^ _167_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.0770    2.0680 v _236_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1035    2.1715 ^ _237_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.1601    2.3316 v _248_/Y (sky130_fd_sc_hd__nand2_1)
+   0.0012    2.3328 v y[3] (out)
+             2.3328   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.3328   data arrival time
+-------------------------------------------------------------
+             6.6672   slack (MET)
+
+
+Startpoint: b[0] (input port clocked by virtual)
+Endpoint: y[4] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   1.0000    1.0000 v input external delay
+   0.0000    1.0000 v b[0] (in)
+   0.2468    1.2468 v _204_/X (sky130_fd_sc_hd__mux2_1)
+   0.1891    1.4359 v _222_/X (sky130_fd_sc_hd__maj3_2)
+   0.1829    1.6188 v _238_/X (sky130_fd_sc_hd__maj3_2)
+   0.1984    1.8172 v _249_/X (sky130_fd_sc_hd__maj3_2)
+   0.1178    1.9351 v _254_/X (sky130_fd_sc_hd__xor2_1)
+   0.2749    2.2100 ^ _262_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1026    2.3126 v _263_/Y (sky130_fd_sc_hd__o21ai_2)
+   0.0014    2.3140 v y[4] (out)
+             2.3140   data arrival time
+
+  10.0000   10.0000   clock virtual (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+  -1.0000    9.0000   output external delay
+             9.0000   data required time
+-------------------------------------------------------------
+             9.0000   data required time
+            -2.3140   data arrival time
+-------------------------------------------------------------
+             6.6860   slack (MET)
+
+
+worst slack max 5.8592
+ELECTRICAL

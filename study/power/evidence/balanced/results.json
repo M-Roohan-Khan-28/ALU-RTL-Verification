@@ -1,0 +1,288 @@
+{
+  "status": "BLOCK_CHECKS_COMPLETE",
+  "commands": [
+    {
+      "name": "logic",
+      "args": [
+        "yosys",
+        "-s",
+        "sim.ys"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "compile",
+      "args": [
+        "iverilog",
+        "-g2012",
+        "-s",
+        "check",
+        "-o",
+        "test",
+        "sim.v",
+        "check.sv"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "exhaustive",
+      "args": [
+        "vvp",
+        "test"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "openroad",
+      "args": [
+        "openroad",
+        "-version"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "sta",
+      "args": [
+        "sta",
+        "-version"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "klayout",
+      "args": [
+        "klayout",
+        "-v"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "route",
+      "args": [
+        "openroad",
+        "-no_init",
+        "-no_splash",
+        "-threads",
+        "2",
+        "-exit",
+        "grid.tcl"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "extract",
+      "args": [
+        "openroad",
+        "-no_init",
+        "-no_splash",
+        "-threads",
+        "2",
+        "-exit",
+        "extract.tcl"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "tt_025C_1v80",
+      "args": [
+        "sta",
+        "-no_init",
+        "-exit",
+        "post.tcl"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "ss_100C_1v60",
+      "args": [
+        "sta",
+        "-no_init",
+        "-exit",
+        "post.tcl"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "ff_n40C_1v95",
+      "args": [
+        "sta",
+        "-no_init",
+        "-exit",
+        "post.tcl"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "stream",
+      "args": [
+        "python3",
+        "-B",
+        "stream.py"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "drc",
+      "args": [
+        "klayout",
+        "-b",
+        "-r",
+        "$SKY130A/libs.tech/klayout/drc/sky130A_mr.drc",
+        "-rd",
+        "input=block.gds",
+        "-rd",
+        "top_cell=alu",
+        "-rd",
+        "report=block.lyrdb",
+        "-rd",
+        "feol=true",
+        "-rd",
+        "beol=true",
+        "-rd",
+        "offgrid=true",
+        "-rd",
+        "floating_met=true",
+        "-rd",
+        "seal=false"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "schematic",
+      "args": [
+        "python3",
+        "-B",
+        "schematic.py"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "reference",
+      "args": [
+        "klayout",
+        "-b",
+        "-r",
+        "$SKY130A/libs.tech/klayout/lvs/sky130.lvs",
+        "-rd",
+        "input=block.gds",
+        "-rd",
+        "top_cell=alu",
+        "-rd",
+        "thr=2",
+        "-rd",
+        "run_mode=deep",
+        "-rd",
+        "top_lvl_pins=true",
+        "-rd",
+        "schematic_simplify=true",
+        "-rd",
+        "simplify=true",
+        "-rd",
+        "combine=true",
+        "-rd",
+        "lvs_sub=VSS",
+        "-rd",
+        "convert_subckts=true",
+        "-rd",
+        "scale=true",
+        "-rd",
+        "report=reference.lvsdb",
+        "-rd",
+        "schematic=reference.spice",
+        "-rd",
+        "target_netlist=reference.cir"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "wrong",
+      "args": [
+        "klayout",
+        "-b",
+        "-r",
+        "$SKY130A/libs.tech/klayout/lvs/sky130.lvs",
+        "-rd",
+        "input=block.gds",
+        "-rd",
+        "top_cell=alu",
+        "-rd",
+        "thr=2",
+        "-rd",
+        "run_mode=deep",
+        "-rd",
+        "top_lvl_pins=true",
+        "-rd",
+        "schematic_simplify=true",
+        "-rd",
+        "simplify=true",
+        "-rd",
+        "combine=true",
+        "-rd",
+        "lvs_sub=VSS",
+        "-rd",
+        "convert_subckts=true",
+        "-rd",
+        "scale=true",
+        "-rd",
+        "report=wrong.lvsdb",
+        "-rd",
+        "schematic=wrong.spice",
+        "-rd",
+        "target_netlist=wrong.cir"
+      ],
+      "exit": 1
+    }
+  ],
+  "hashes": {
+    "grid.tcl": "ced0efac4bf337d1f7d23c1e00e25b0f5f2aeaeb5b43206b07dbd973878fb565",
+    "stream.py": "9f7da9ed030da11edf6a81b4f79e6521e620ace5e6736f5f35fc82f404ce12af",
+    "schematic.py": "079d3b93a9b6386fbc0b8a9339a2d41a3fd9c47b2c6b97a3d9de46853f28b148",
+    "run.py": "0be2de9408e2a134fac79fb59009a394fd577b77180e6ac33c9105ac5aa8b312",
+    "timing.tcl": "bb9a350cd6053183559c0de9a647f18d8a504dc8aba748bc8326c684f2e5d8b8",
+    "sky130_fd_sc_hd__nom.tlef": "5de46c6f7c2cf82599b93d30a6459465f770f63c85b36182c672782219938519",
+    "sky130_fd_sc_hd.lef": "3a3ea4e9d0973402702764d897659e52fe3d413eb48c306cd811de40a75264fa",
+    "sky130_fd_sc_hd.gds": "c0cce10fedffd4f5b3eb4c95bbefd2b035c33bfb9264d35c8495743b3b852911",
+    "sky130_fd_sc_hd.spice": "304da9725492089107bb20840a4020558b028487d300f8df79bbbad5332aaa99",
+    "sky130A.map": "80a0e06eb733f1ebd3b37f971162112dee2ec0834751ac54ae71a3eead6fbf14",
+    "sky130A_mr.drc": "caf4a6b08cb12f78d6bb2d120737424c786b3bae8d6489234b9b269e91107bfc",
+    "sky130.lvs": "5b4ede4bdb4744b60e42c9b29baa93f40bb24430fb8f3a48a276a712a492ac38",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "sky130_fd_sc_hd__ss_100C_1v60.lib": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "rules.openrcx.sky130A.nom.magic": "66be74b902a25b330ab18795e6b8e8dd0d4e4e4c4e771144e9b20aaadc1b7acd",
+    "check.sv": "f8361702fd6b395c820d89607c28f8eea26ab92232148beb7f8873ac51f8d44a",
+    "mapped.v": "6df6efa07ec663072d1780d4a0a58025cbd19afebcfcf4da48ff84626b0f1c6d",
+    "powered.def": "170121872e39100414a5f6372c0462deac30c218fc724dda5e22b1076e46dac9",
+    "block.spef": "fc553b754c516623c79850aef73ba46ea8f72996a5b8a3e6eb4bdcc50b0cac3f",
+    "block.gds": "2220eb427cde1d8b58d3b67ea5aa184e7b41007803ddd08f72f34726c453aaeb",
+    "block.lyrdb": "b5c9b80dff04a6cfbe803b87e6bcf62f76295492523b7b579eb14997c3eba049",
+    "reference.spice": "e871d193e4f811267487a47f0bfe03cd78753c3117636e2a78e141a1dff8fd3b",
+    "reference.lvsdb": "51480a5db417e1c36559fd3f7bbe7fc5b7041683de737de210fafa08020393da",
+    "wrong.spice": "0da23db8056c797c518306ce81c60f0abff4786ff04abd0a1d0caddfa7056801",
+    "wrong.lvsdb": "c0f3609b507c7fba9bebfc2fdb78aa08c72133969dbaf97d317ebe9f9b4510d3"
+  },
+  "timing_ns": {
+    "tt_025C_1v80": 4.5593,
+    "ss_100C_1v60": 0.9756,
+    "ff_n40C_1v95": 5.8592
+  },
+  "input_sha256": "f196faa8f8376c10b0aeff00ee44b37ed67147c8732622652102aa2bc74efa95",
+  "variant": "--balance",
+  "exhaustive": 524288,
+  "openroad": "dcf36133a369abc8f3c5e5738cd4d82e4903c0e0",
+  "sta": "2.7.0",
+  "klayout": "KLayout 0.30.7",
+  "skipped_enclosures": 10,
+  "taps": 44,
+  "fillers": 341,
+  "nets": 181,
+  "electrical_violations": {
+    "tt_025C_1v80": 0,
+    "ss_100C_1v60": 0,
+    "ff_n40C_1v95": 0
+  },
+  "instances": 547,
+  "masters": 41,
+  "categories": 249,
+  "markers": 0
+}
