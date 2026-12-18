@@ -1,0 +1,343 @@
+[
+  {
+    "case": "map",
+    "name": "yosys",
+    "args": [
+      "yosys",
+      "-V"
+    ],
+    "exit": 0,
+    "seconds": 0.07664935299999964
+  },
+  {
+    "case": "map",
+    "name": "sta",
+    "args": [
+      "sta",
+      "-version"
+    ],
+    "exit": 0,
+    "seconds": 0.023712692000000146
+  },
+  {
+    "case": "map",
+    "name": "iverilog",
+    "args": [
+      "iverilog",
+      "-V"
+    ],
+    "exit": 0,
+    "seconds": 0.021941789000000433
+  },
+  {
+    "case": "original",
+    "name": "map",
+    "args": [
+      "yosys",
+      "-s",
+      "map.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.4566760099999998
+  },
+  {
+    "case": "original",
+    "name": "proof",
+    "args": [
+      "yosys",
+      "-s",
+      "proof.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.32757235399999995
+  },
+  {
+    "case": "original",
+    "name": "sim_netlist",
+    "args": [
+      "yosys",
+      "-s",
+      "sim.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.20067305199999996
+  },
+  {
+    "case": "original",
+    "name": "compile",
+    "args": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "check",
+      "-o",
+      "test",
+      "sim.v",
+      "check.sv"
+    ],
+    "exit": 0,
+    "seconds": 0.04449090800000022
+  },
+  {
+    "case": "original",
+    "name": "exhaustive",
+    "args": [
+      "vvp",
+      "test"
+    ],
+    "exit": 0,
+    "seconds": 5.7456032850000005
+  },
+  {
+    "case": "original",
+    "name": "compile_fault",
+    "args": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "check",
+      "-o",
+      "bad",
+      "fault.v",
+      "check.sv"
+    ],
+    "exit": 0,
+    "seconds": 0.053426462000000896
+  },
+  {
+    "case": "original",
+    "name": "fault",
+    "args": [
+      "vvp",
+      "bad"
+    ],
+    "exit": 1,
+    "seconds": 0.024394656000000126
+  },
+  {
+    "case": "original",
+    "name": "tt_025C_1v80",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.28220580500000025
+  },
+  {
+    "case": "original",
+    "name": "ss_100C_1v60",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.2758388079999996
+  },
+  {
+    "case": "original",
+    "name": "ff_n40C_1v95",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.29648963100000003
+  },
+  {
+    "case": "barrel",
+    "name": "map",
+    "args": [
+      "yosys",
+      "-s",
+      "map.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.3880629570000007
+  },
+  {
+    "case": "barrel",
+    "name": "proof",
+    "args": [
+      "yosys",
+      "-s",
+      "proof.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.29305079099999887
+  },
+  {
+    "case": "barrel",
+    "name": "sim_netlist",
+    "args": [
+      "yosys",
+      "-s",
+      "sim.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.1721046820000005
+  },
+  {
+    "case": "barrel",
+    "name": "compile",
+    "args": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "check",
+      "-o",
+      "test",
+      "sim.v",
+      "check.sv"
+    ],
+    "exit": 0,
+    "seconds": 0.043277329000000364
+  },
+  {
+    "case": "barrel",
+    "name": "exhaustive",
+    "args": [
+      "vvp",
+      "test"
+    ],
+    "exit": 0,
+    "seconds": 7.491772909
+  },
+  {
+    "case": "barrel",
+    "name": "tt_025C_1v80",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.3519572289999999
+  },
+  {
+    "case": "barrel",
+    "name": "ss_100C_1v60",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.35862691900000243
+  },
+  {
+    "case": "barrel",
+    "name": "ff_n40C_1v95",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.3471064429999977
+  },
+  {
+    "case": "both",
+    "name": "map",
+    "args": [
+      "yosys",
+      "-s",
+      "map.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.5791509909999988
+  },
+  {
+    "case": "both",
+    "name": "proof",
+    "args": [
+      "yosys",
+      "-s",
+      "proof.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.35411826300000016
+  },
+  {
+    "case": "both",
+    "name": "sim_netlist",
+    "args": [
+      "yosys",
+      "-s",
+      "sim.ys"
+    ],
+    "exit": 0,
+    "seconds": 0.19855572199999827
+  },
+  {
+    "case": "both",
+    "name": "compile",
+    "args": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "check",
+      "-o",
+      "test",
+      "sim.v",
+      "check.sv"
+    ],
+    "exit": 0,
+    "seconds": 0.05791385699999907
+  },
+  {
+    "case": "both",
+    "name": "exhaustive",
+    "args": [
+      "vvp",
+      "test"
+    ],
+    "exit": 0,
+    "seconds": 8.028742767
+  },
+  {
+    "case": "both",
+    "name": "tt_025C_1v80",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.37172836599999926
+  },
+  {
+    "case": "both",
+    "name": "ss_100C_1v60",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.413373227000001
+  },
+  {
+    "case": "both",
+    "name": "ff_n40C_1v95",
+    "args": [
+      "sta",
+      "-no_init",
+      "-exit",
+      "timing.tcl"
+    ],
+    "exit": 0,
+    "seconds": 0.44318115799999447
+  }
+]

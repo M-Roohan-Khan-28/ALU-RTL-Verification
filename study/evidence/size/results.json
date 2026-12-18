@@ -1,0 +1,8 @@
+{
+  "tuned": {
+    "area_um2": 1116.0704,
+    "formal": "PASS",
+    "exhaustive": 524288,
+    "netlist_sha256": "f196faa8f8376c10b0aeff00ee44b37ed67147c8732622652102aa2bc74efa95"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "command": [
+      "yosys",
+      "-s",
+      "proof.ys"
+    ],
+    "exit": 0
+  },
+  {
+    "command": [
+      "yosys",
+      "-s",
+      "sim.ys"
+    ],
+    "exit": 0
+  },
+  {
+    "command": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "check",
+      "-o",
+      "test",
+      "sim.v",
+      "check.sv"
+    ],
+    "exit": 0
+  },
+  {
+    "command": [
+      "vvp",
+      "test"
+    ],
+    "exit": 0
+  }
+]

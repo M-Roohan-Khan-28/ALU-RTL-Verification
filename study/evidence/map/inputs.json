@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "design.sv": "326336abda3260fbe79991f3e851ef2eb492f0d449704906b3fba56496c49c4f",
+    "shared.sv": "9dfce1fcfe27488af3dbd351a171b16d874598dcc9d2ac39b1190612bf35fecf",
+    "check.sv": "f8361702fd6b395c820d89607c28f8eea26ab92232148beb7f8873ac51f8d44a",
+    "timing.tcl": "bb9a350cd6053183559c0de9a647f18d8a504dc8aba748bc8326c684f2e5d8b8",
+    "run.py": "8b1deccdee2bc2d5232d9fda5fe157407837d8ce547cba764de9fbd8986182f3",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "sky130_fd_sc_hd__ss_100C_1v60.lib": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139"
+  },
+  "pdk": "$PDK_ROOT/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A",
+  "versions": {
+    "yosys": [
+      "/nix/store/6b1p8qj1k1pam5j96xxqxl43xmr3lni9-devshell-dir/bin/yosys",
+      "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)"
+    ],
+    "sta": [
+      "/nix/store/6b1p8qj1k1pam5j96xxqxl43xmr3lni9-devshell-dir/bin/sta",
+      "2.7.0"
+    ],
+    "iverilog": [
+      "/nix/store/6b1p8qj1k1pam5j96xxqxl43xmr3lni9-devshell-dir/bin/iverilog",
+      "Icarus Verilog version 13.0 (devel) ()"
+    ]
+  }
+}

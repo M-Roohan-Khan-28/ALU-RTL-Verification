@@ -1,0 +1,338 @@
+[
+  {
+    "file": "balanced/receipt.json",
+    "committed_sha256": "cdbbb8099daf5c13f9fe5b2d37301aa70a04c4974afa0ff757eb90d0a40a25a3",
+    "original_artifact": "asic-public-01/balanced/receipt.json",
+    "original_sha256": "5039b86297d2456905ccc78b635bbd5d680b1a2adf4059f57e3a0448135054c4"
+  },
+  {
+    "file": "balanced/tuned/route.log",
+    "committed_sha256": "60eb548714e971446dc3fb113712bed7bdcccc14166aa4fbf61159fdf3f137cb",
+    "original_artifact": "asic-public-01/balanced/tuned/route.log",
+    "original_sha256": "08321749ae61a2320a43eb458f1f51558090ab1a90ebbad882f21c160814a8ab"
+  },
+  {
+    "file": "balanced.svg",
+    "committed_sha256": "196a00ceff53bea99f094e2bd59bd11270e45a62896e5a89265d1391fea5590d",
+    "original_artifact": "asic-public-01/balanced/tuned/routed.def",
+    "original_sha256": "1809ec357dea779c883332adc81a4c3b33bbe8eb22754d0195784ed3e8a3e36f"
+  },
+  {
+    "file": "extract/both/extract.log",
+    "committed_sha256": "522e30553f47a9f611d0d42efb51dfa55e134fdd97c1d9fa811614c2c73c6c76",
+    "original_artifact": "asic-public-01/extract/both/extract.log",
+    "original_sha256": "67de1e1402809c8c9abe160377ed40ccb787f726eefd9ffc5f42757b04ddfd70"
+  },
+  {
+    "file": "extract/both/ff_n40C_1v95.log",
+    "committed_sha256": "33340469b9e6f9b05881169698757e7191c2eb6628622d9c25b0969e71af329c",
+    "original_artifact": "asic-public-01/extract/both/ff_n40C_1v95.log",
+    "original_sha256": "33340469b9e6f9b05881169698757e7191c2eb6628622d9c25b0969e71af329c"
+  },
+  {
+    "file": "extract/both/ss_100C_1v60.log",
+    "committed_sha256": "176d1d37f51724055befc2bf4beec341deb37b3c06115b9fd4e986ef31f275e0",
+    "original_artifact": "asic-public-01/extract/both/ss_100C_1v60.log",
+    "original_sha256": "176d1d37f51724055befc2bf4beec341deb37b3c06115b9fd4e986ef31f275e0"
+  },
+  {
+    "file": "extract/both/tt_025C_1v80.log",
+    "committed_sha256": "071825e16311b40de36c0df61e97feb40021cbd7138caa5dee0f4a15de0321ab",
+    "original_artifact": "asic-public-01/extract/both/tt_025C_1v80.log",
+    "original_sha256": "071825e16311b40de36c0df61e97feb40021cbd7138caa5dee0f4a15de0321ab"
+  },
+  {
+    "file": "extract/commands.json",
+    "committed_sha256": "c963d21ae30b419f42c616909d1b6015dc248c7c76eee07b530df370ee0fbe2e",
+    "original_artifact": "asic-public-01/extract/commands.json",
+    "original_sha256": "f26d58b545e0fd953cabf7b23beb953d26c27f0ef4060e362019a4e33f7391a4"
+  },
+  {
+    "file": "extract/original/extract.log",
+    "committed_sha256": "9828f7162dd16bfcda90998ca6e87a9aabba7c736c1b08bbe7d557d60f286ee0",
+    "original_artifact": "asic-public-01/extract/original/extract.log",
+    "original_sha256": "71dd6d8eee7d6be0db9e7feccb0b28804b3efb3a878a7f97ee56b9b0ec7bfbaf"
+  },
+  {
+    "file": "extract/original/ff_n40C_1v95.log",
+    "committed_sha256": "9155a5bd10685b66fa65e50b639586778b05f942b32160a044696a99fbc70b3e",
+    "original_artifact": "asic-public-01/extract/original/ff_n40C_1v95.log",
+    "original_sha256": "9155a5bd10685b66fa65e50b639586778b05f942b32160a044696a99fbc70b3e"
+  },
+  {
+    "file": "extract/original/ss_100C_1v60.log",
+    "committed_sha256": "d7e72e855dafdf2efb02a9c5a4929a75d923cbfb63c84abac8f2495b3bf0b32b",
+    "original_artifact": "asic-public-01/extract/original/ss_100C_1v60.log",
+    "original_sha256": "d7e72e855dafdf2efb02a9c5a4929a75d923cbfb63c84abac8f2495b3bf0b32b"
+  },
+  {
+    "file": "extract/original/tt_025C_1v80.log",
+    "committed_sha256": "cfd22eb6c261e259e43477ebcaf9e361213edfa1ee9c71f6e22747629dfa1b3d",
+    "original_artifact": "asic-public-01/extract/original/tt_025C_1v80.log",
+    "original_sha256": "cfd22eb6c261e259e43477ebcaf9e361213edfa1ee9c71f6e22747629dfa1b3d"
+  },
+  {
+    "file": "extract/results.json",
+    "committed_sha256": "01e51e8d0ba8fe1d3add0d62ab584ddfc37a53bccd7e8f200f6f4372e21a8b6c",
+    "original_artifact": "asic-public-01/extract/results.json",
+    "original_sha256": "1e5a40cdabc0de5a08ee5dce102b6f36ee57fede38bba3e88db36e925f2bf0ed"
+  },
+  {
+    "file": "final/commands.json",
+    "committed_sha256": "8cc0d776ccc7511dc11cc68328d26d1218f9fc701eb577bcc121336b927f954a",
+    "original_artifact": "asic-public-01/final/commands.json",
+    "original_sha256": "9fe5d17eddde2a6018afec8062454f08e5c92078059b9453893667a333d8156f"
+  },
+  {
+    "file": "final/results.json",
+    "committed_sha256": "b63fb1fd29e3622f18519254bad76d322a8786cb1ccb19b2c8ba197293286525",
+    "original_artifact": "asic-public-01/final/results.json",
+    "original_sha256": "7f33dde3f611398deb3c375e311004d4d2bd8d19edeff80a5243bcf3a1e10d55"
+  },
+  {
+    "file": "final/tuned/extract.log",
+    "committed_sha256": "3cc1c0319a320071e3b01159a2fd2f88d379e4ac6760fc5e5d0e140d38bb3edc",
+    "original_artifact": "asic-public-01/final/tuned/extract.log",
+    "original_sha256": "a9c3148421c4725f035f4f48d753d35e1ec94a19c11dddd136b76060e6a40330"
+  },
+  {
+    "file": "final/tuned/ff_n40C_1v95.log",
+    "committed_sha256": "e1ea79a3fba3f65c3b31c8a402d61e2d1adefc7494d68f1b506b91d970f1103b",
+    "original_artifact": "asic-public-01/final/tuned/ff_n40C_1v95.log",
+    "original_sha256": "e1ea79a3fba3f65c3b31c8a402d61e2d1adefc7494d68f1b506b91d970f1103b"
+  },
+  {
+    "file": "final/tuned/ss_100C_1v60.log",
+    "committed_sha256": "6d45f26da89ff361174cc323682be718d9c05564e2e2e818be04c13cf634444f",
+    "original_artifact": "asic-public-01/final/tuned/ss_100C_1v60.log",
+    "original_sha256": "6d45f26da89ff361174cc323682be718d9c05564e2e2e818be04c13cf634444f"
+  },
+  {
+    "file": "final/tuned/tt_025C_1v80.log",
+    "committed_sha256": "f6e9009313d0d903e5380d5101448ab980154900dba2b414494a0ce26faebcd6",
+    "original_artifact": "asic-public-01/final/tuned/tt_025C_1v80.log",
+    "original_sha256": "f6e9009313d0d903e5380d5101448ab980154900dba2b414494a0ce26faebcd6"
+  },
+  {
+    "file": "fpga/both/output_files/trial.fit.summary",
+    "committed_sha256": "bfa634ef6636edd3f7a23976522de57ecd09432eca6f7ce7e9b47e504dc85cca",
+    "original_artifact": "fpga-public-01/both/output_files/trial.fit.summary",
+    "original_sha256": "49ad79c3f64dfb84b7a85dd11311644a9ee8ec13f09829f4bd7907fdf7707ae3"
+  },
+  {
+    "file": "fpga/both/output_files/trial.map.summary",
+    "committed_sha256": "edd912b0d14863e9db45184168a0f43055c0d8122627f825b448949860342ad4",
+    "original_artifact": "fpga-public-01/both/output_files/trial.map.summary",
+    "original_sha256": "c502af968fc68abaabb73f3769fd73f12af8ac9b09d9088f7420a3c0a5231f39"
+  },
+  {
+    "file": "fpga/both/output_files/trial.sta.summary",
+    "committed_sha256": "9706b42da69c56bae91759d2528b39e405c35bdd47eaccaa23f220a1797ea69d",
+    "original_artifact": "fpga-public-01/both/output_files/trial.sta.summary",
+    "original_sha256": "b618b813241f1263438f094e076b5a80d8c47510f898b7e095836ac8bfafb01b"
+  },
+  {
+    "file": "fpga/both/trial.qsf",
+    "committed_sha256": "b46351bfe395f47bd378b41da6389878ab0ca8459a162cb87807dfa03e45ba2d",
+    "original_artifact": "fpga-public-01/both/trial.qsf",
+    "original_sha256": "deea3b5573344931ad34286f3aa8c68111f3404c406b8795a5e41e6be804eb9e"
+  },
+  {
+    "file": "fpga/both/trial.sdc",
+    "committed_sha256": "3dc39d2e75b2268d7a9490f290a5fc0a19a76cdf234fc4bdea8a4d76093d13cd",
+    "original_artifact": "fpga-public-01/both/trial.sdc",
+    "original_sha256": "3a6d7c1897bbb6b3f7d9ac30a28d961d4fc6fbafa51f1c23f894360afe566482"
+  },
+  {
+    "file": "fpga/commands.json",
+    "committed_sha256": "c1d15a16781ddd49ce8b3d67446ac4f808e1c9665d2e66e63dba5bfcae38c7e4",
+    "original_artifact": "fpga-public-01/commands.json",
+    "original_sha256": "6613342d8c59fb43e54d33beec91f7f4ab336dc7fb344f3d7374e4c5f2b0a587"
+  },
+  {
+    "file": "fpga/original/output_files/trial.fit.summary",
+    "committed_sha256": "b1ea802578d38d7ee5ef456cf23bafb89f053ae91eb4a03fa96585842e86601d",
+    "original_artifact": "fpga-public-01/original/output_files/trial.fit.summary",
+    "original_sha256": "08959dbdf00e70c1b6caa60ecf24aa95e16e9b852367e9ae63b3644d7839e627"
+  },
+  {
+    "file": "fpga/original/output_files/trial.map.summary",
+    "committed_sha256": "d6eeb3501aa15de0c65d8ee9a93541b9b1552456d42267ce140cb643ec2e1a02",
+    "original_artifact": "fpga-public-01/original/output_files/trial.map.summary",
+    "original_sha256": "9a0ec587c3c4256de8abda926c7838cff48a18f17d00306ae6f0d56b66b34c6b"
+  },
+  {
+    "file": "fpga/original/output_files/trial.sta.summary",
+    "committed_sha256": "34fff24fb248ff9d08a708509cc45c58ffa8c1cf0c2f56b04326d7440f5f405b",
+    "original_artifact": "fpga-public-01/original/output_files/trial.sta.summary",
+    "original_sha256": "a78e9378753453b06eb084e070435016dceb6bfcbfcccbd3ae13d9eb20fe88b5"
+  },
+  {
+    "file": "fpga/original/trial.qsf",
+    "committed_sha256": "b0316515b6a2902451f8b348ff6f560ec47b2d85efbfc1ce8afe6a3a09fe11fb",
+    "original_artifact": "fpga-public-01/original/trial.qsf",
+    "original_sha256": "046a0a39f92aee285a2db62138af106b4266d7fe97a1ef4cc6e7f06499866d8d"
+  },
+  {
+    "file": "fpga/original/trial.sdc",
+    "committed_sha256": "3dc39d2e75b2268d7a9490f290a5fc0a19a76cdf234fc4bdea8a4d76093d13cd",
+    "original_artifact": "fpga-public-01/original/trial.sdc",
+    "original_sha256": "3a6d7c1897bbb6b3f7d9ac30a28d961d4fc6fbafa51f1c23f894360afe566482"
+  },
+  {
+    "file": "map/barrel/exhaustive.log",
+    "committed_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b",
+    "original_artifact": "asic-public-01/map/barrel/exhaustive.log",
+    "original_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b"
+  },
+  {
+    "file": "map/barrel/map.log",
+    "committed_sha256": "17c98bd68852fa86bdccee2276e5f92d5fa565f8f05b9eab19dfdf179648c0e8",
+    "original_artifact": "asic-public-01/map/barrel/map.log",
+    "original_sha256": "a6b579ff48b57eb324eb882932d7a5cfcf5f784adce3cbccb6c91b749fa6ed69"
+  },
+  {
+    "file": "map/barrel/proof.log",
+    "committed_sha256": "ceab63f734fc221e2b73fd3d7604e133a5bf21d1d68ebcb173634f2001bdedf7",
+    "original_artifact": "asic-public-01/map/barrel/proof.log",
+    "original_sha256": "1edb3c768c08bc3a35909640ebd07b705bb2be124e88257bdf2ce83f0d9caf35"
+  },
+  {
+    "file": "map/barrel/sim_netlist.log",
+    "committed_sha256": "769abe86199726e472e2efb470e73798d14d248df78f605e80a39528302ea658",
+    "original_artifact": "asic-public-01/map/barrel/sim_netlist.log",
+    "original_sha256": "7d15f65bfc8200e4e2b1b4d070561f6eff6c20fd0bf4a10e52e436cd1087803a"
+  },
+  {
+    "file": "map/both/exhaustive.log",
+    "committed_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b",
+    "original_artifact": "asic-public-01/map/both/exhaustive.log",
+    "original_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b"
+  },
+  {
+    "file": "map/both/map.log",
+    "committed_sha256": "b1e4c6771b3426407177853eb9caaa60f406b5685efcef8b443a45bf7ad51a36",
+    "original_artifact": "asic-public-01/map/both/map.log",
+    "original_sha256": "cc70fc03b993c5d89fcf607d4430d3b9bcbd4d3c30e1bf61723fc61095f01a32"
+  },
+  {
+    "file": "map/both/proof.log",
+    "committed_sha256": "a18ae9090b653dc842ac748141a6d385b757563cb8d5afb48257de37ba197a97",
+    "original_artifact": "asic-public-01/map/both/proof.log",
+    "original_sha256": "6f581e1d8d29cad4865a7c502066b5475c4f1beb494b6c700d09f0093650d501"
+  },
+  {
+    "file": "map/both/sim_netlist.log",
+    "committed_sha256": "a0560b716c9d8e483577c07d1a7a4449f1a940ffd7f6a40a9e03422745b41962",
+    "original_artifact": "asic-public-01/map/both/sim_netlist.log",
+    "original_sha256": "8a1b31c6e74408b9a7cd54a945e1195eac19899451c2744fcf2293acb7a17a15"
+  },
+  {
+    "file": "map/commands.json",
+    "committed_sha256": "16fa6f8abac8644e0a880fcfaa55ee0f7f3084d9ee1e6de069299a272b1d91ae",
+    "original_artifact": "asic-public-01/map/commands.json",
+    "original_sha256": "c328736e89372ce93217a2310027c28a2497cd3dadb8b6fa43f4fedff7447424"
+  },
+  {
+    "file": "map/inputs.json",
+    "committed_sha256": "b9ca077a580f0554b782fdba24f93a16598ed24863a1d6deffd3c4d9b43e1fd9",
+    "original_artifact": "asic-public-01/map/inputs.json",
+    "original_sha256": "10511dc0c0cdf32ffddfe5c3c1044946eb63d28d7c9128e827581b877025f017"
+  },
+  {
+    "file": "map/original/exhaustive.log",
+    "committed_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b",
+    "original_artifact": "asic-public-01/map/original/exhaustive.log",
+    "original_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b"
+  },
+  {
+    "file": "map/original/fault.log",
+    "committed_sha256": "7494b5ff83bc810d77029533084d00e499758f17bb563c0fd6fcc15d0902b98b",
+    "original_artifact": "asic-public-01/map/original/fault.log",
+    "original_sha256": "7494b5ff83bc810d77029533084d00e499758f17bb563c0fd6fcc15d0902b98b"
+  },
+  {
+    "file": "map/original/map.log",
+    "committed_sha256": "82d43a6ad197a18a2070becd06245f847846cabffdf56454eb3155f0847617c6",
+    "original_artifact": "asic-public-01/map/original/map.log",
+    "original_sha256": "2963b6b8829b695a4cbccbd18ee8d4b0199801995dec5fda0cc30325fc0b03ab"
+  },
+  {
+    "file": "map/original/proof.log",
+    "committed_sha256": "a377b1e9b00bf7b89b2e1310a79289a1a78f093423bfb0a6655260c0b4e02a6b",
+    "original_artifact": "asic-public-01/map/original/proof.log",
+    "original_sha256": "ac58eb4cb261abe687a88c07206d2ade7d8534186621e41209e148f8a18f330d"
+  },
+  {
+    "file": "map/original/sim_netlist.log",
+    "committed_sha256": "85a6ecf4a8ee99e87218514c901f229cf8c187ef0578a8734f0eb1ae7784ed22",
+    "original_artifact": "asic-public-01/map/original/sim_netlist.log",
+    "original_sha256": "81016f2216e31d8325d19ddd4ac303ef7ffb100bad8fe375d225db4235c0a97e"
+  },
+  {
+    "file": "map/results.json",
+    "committed_sha256": "199ecc4007c7b87534a1f1e6bd2b3a6000f0d427bc95d15c0134699cbe70fb39",
+    "original_artifact": "asic-public-01/map/results.json",
+    "original_sha256": "b6510a508e9b519879c0ebbc7b303e5ab96838af1bce1a997c3be036d0c9b625"
+  },
+  {
+    "file": "original.svg",
+    "committed_sha256": "f3a65373686860afdd9a3c8033d7fc4d552c52ae2f3705cea0741ba3a1914ab7",
+    "original_artifact": "asic-public-01/route/original/routed.def",
+    "original_sha256": "0d3992fd326ddaa049c4bd5f36e16efd34a359d4d5615e1ceca608ca154a6db8"
+  },
+  {
+    "file": "route/both/proof.log",
+    "committed_sha256": "5ccecce7ea78298e480de52e26ef95770645fccaadcf6dc6ac3301eaf3afe3c8",
+    "original_artifact": "asic-public-01/route/both/proof.log",
+    "original_sha256": "149c88c24d46f1a2d26fafa15b609086fd4884237379f47f28d9f3a0a16d3b31"
+  },
+  {
+    "file": "route/both/route.log",
+    "committed_sha256": "d848d62a755c4c19715d565852f063a11c69d2660a4805dfc99d8a69e71b7435",
+    "original_artifact": "asic-public-01/route/both/route.log",
+    "original_sha256": "d1e1b268a046c6866f77ac4af840e911379ca9e2080e555ba8e1289c99325b40"
+  },
+  {
+    "file": "route/original/route.log",
+    "committed_sha256": "4bfc6f079e492ce9a82ffee7cb4abf0a7f16f7158e20f2fccd4d4f97511cfe31",
+    "original_artifact": "asic-public-01/route/original/route.log",
+    "original_sha256": "f10a5955dc4e44916b3c0005bf34835d8dd888715230b0e05aa69cb622e706d3"
+  },
+  {
+    "file": "route/receipt.json",
+    "committed_sha256": "1d81945efe0b339f0befd1b6caed49242d3fe2a2e14edbfe3d52252d3ceddc61",
+    "original_artifact": "asic-public-01/route/receipt.json",
+    "original_sha256": "7b0feb49c34ce1da16b01f74f40f00222e547a431f8b6f62c1ce5f33c9dbf684"
+  },
+  {
+    "file": "size/commands.json",
+    "committed_sha256": "2bd12a8ca024bed887c8dfce85eab5f32823b778b6f03d5b12cdf0ca7ffb4cc5",
+    "original_artifact": "asic-public-01/size/commands.json",
+    "original_sha256": "678d446d208d6ba046f697cbc9dae81c35378b769e93572e0f959c2ecda3de3e"
+  },
+  {
+    "file": "size/results.json",
+    "committed_sha256": "1c68be506886c2ae5b1d4831a650e5de763c1328ac64e57d3db03f3cf2b6dc90",
+    "original_artifact": "asic-public-01/size/results.json",
+    "original_sha256": "e05d8ba093a6b1e281913963d65a0308626e8458b100dba4d6fb55c37ac114e1"
+  },
+  {
+    "file": "size/tuned/exhaustive.log",
+    "committed_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b",
+    "original_artifact": "asic-public-01/size/tuned/exhaustive.log",
+    "original_sha256": "d35bf9fe001baa82f2b3c82ee78b85a2e741b09884e551cb82eb200c1216e82b"
+  },
+  {
+    "file": "size/tuned/proof.log",
+    "committed_sha256": "c1c5443a41c4f1ddde8589b843e388f1deef8f79e7e361a8164e08f0c798b001",
+    "original_artifact": "asic-public-01/size/tuned/proof.log",
+    "original_sha256": "18502487c163618e8b77121ca880fe6f353fdde178392a7f0f668bab10c02469"
+  },
+  {
+    "file": "size/tuned/sim_netlist.log",
+    "committed_sha256": "54cd7e14e6abfc4a1e4a0d8d6dbfc7e670f93cfe827ade6be1aab3c334c81f9c",
+    "original_artifact": "asic-public-01/size/tuned/sim_netlist.log",
+    "original_sha256": "5dba8cbc1570a6849d057a0dc69d6dc152626a3ff55bdce12fa4092c13145a10"
+  }
+]

@@ -1,0 +1,2 @@
+FATAL: check.sv:27: MISMATCH op=0 a=0 b=0 expected=0 got=0000000000
+       Time: 1  Scope: check

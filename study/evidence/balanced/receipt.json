@@ -1,0 +1,25 @@
+{
+  "tuned": {
+    "command": [
+      "openroad",
+      "-no_init",
+      "-no_splash",
+      "-threads",
+      "2",
+      "-exit",
+      "route.tcl"
+    ],
+    "exit": 0,
+    "accepted": true,
+    "hashes": {
+      "mapped.v": "f196faa8f8376c10b0aeff00ee44b37ed67147c8732622652102aa2bc74efa95",
+      "placed.def": "a03567971e13091c59d32cf3a2f41ad148253eb303aa20acaf5b5e89bd8d41bd",
+      "route.log": "08321749ae61a2320a43eb458f1f51558090ab1a90ebbad882f21c160814a8ab",
+      "route.tcl": "b48b99f3f68e83d2e666061e49eb999176468328882b3cbd05dfd3afb617fa05",
+      "routed.def": "1809ec357dea779c883332adc81a4c3b33bbe8eb22754d0195784ed3e8a3e36f",
+      "routed.odb": "d4b1759ec399768431c3b786ffa0fbfe2add1a84739fd8b4fc5731c7717b5886",
+      "signals.guide": "bc9b541461e58f413f1f635503572b899e2196fa556f0b665ab7e3b68ebe4cc8",
+      "violations.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

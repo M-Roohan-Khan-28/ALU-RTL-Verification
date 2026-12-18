@@ -1,0 +1,20 @@
+{
+  "original": {
+    "spef_sha256": "c1c4717dcce1a4146aa9cb0807f3d7a52ce840078d974c1ac2cd82998410fd1b",
+    "nets": 216,
+    "slack_ns": {
+      "tt_025C_1v80": 4.1798,
+      "ss_100C_1v60": 0.4305,
+      "ff_n40C_1v95": 5.6056
+    }
+  },
+  "both": {
+    "spef_sha256": "1652efca25c9a2dee69d8cce09c9bcfbca82cc4233282a91c63dd6537a60bb0f",
+    "nets": 181,
+    "slack_ns": {
+      "tt_025C_1v80": 4.1832,
+      "ss_100C_1v60": 0.124,
+      "ff_n40C_1v95": 5.6959
+    }
+  }
+}

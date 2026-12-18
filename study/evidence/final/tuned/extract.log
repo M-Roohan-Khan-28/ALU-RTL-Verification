@@ -1,0 +1,11 @@
+[INFO RCX-0435] Reading extraction model file $PDK_ROOT/sky130A/libs.ref/sky130_fd_sc_hd/../../libs.tech/openlane/rules.openrcx.sky130A.nom.magic ...
+[INFO RCX-0434] Defined process_corner MinMax0 with ext_model_index 0 (using extRulesFile defaults)
+[INFO RCX-0436] RC segment generation alu (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 764 rc segments
+[INFO RCX-0439] Coupling Cap extraction alu ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 49% of 1298 wires extracted
+[INFO RCX-0442] 100% of 1298 wires extracted
+[INFO RCX-0045] Extract 179 nets, 945 rsegs, 945 caps, 1907 ccs
+[INFO RCX-0443] 181 nets finished
+RC_SAVED
